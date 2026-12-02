@@ -28,9 +28,7 @@
 	"type": "module",
 	"dependencies": {
 		"@sveltejs/adapter-node": "^5.2.3",
-		"dotenv": "^16.4.5",
 		"f-babagang": "file:",
-		"firebase": "^10.13.1",
 		"svelte-adapter-static-digitalocean": "^3.0.0"
 	}
 }
